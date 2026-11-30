@@ -1,4 +1,5 @@
 ﻿ID_Registro,Fecha_Hora,Nombre_Invitado,Asistencia (Sí/No),Boletos_Confirmados,Mesa_Asignada,Mensaje_Para_Anfitriones,Estado_CheckIn
+"EC-8E75AD","2026-11-30 09:50","Uriel Villarreal","Pendiente",2,"Mesa 7","","PENDIENTE"
 "EC-DDEDC7","2026-11-30 09:50","René Palavecino","Sí",3,"Mesa 7","","PENDIENTE"
 "EC-718811","2026-11-30 09:50","Leo Jimenez","Sí",1,"Mesa 7","","PENDIENTE"
 "EC-2C684A","2026-11-30 09:50","Yolanda Bustos","Sí",3,"Mesa 4","","PENDIENTE"
