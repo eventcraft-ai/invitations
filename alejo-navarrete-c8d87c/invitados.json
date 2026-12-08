@@ -498,5 +498,15 @@
     "mesaAsignada": "Mesa 2",
     "mensajeParaAnfitriones": "",
     "estadoCheckIn": "PENDIENTE"
+  },
+  {
+    "idRegistro": "EC-56E09F",
+    "fechaHora": "2026-12-08 19:13",
+    "nombreInvitado": "Darío Sanchez y familia",
+    "asistencia": "Sí",
+    "boletosConfirmados": 3,
+    "mesaAsignada": "Mesa 5",
+    "mensajeParaAnfitriones": "",
+    "estadoCheckIn": "PENDIENTE"
   }
 ]
